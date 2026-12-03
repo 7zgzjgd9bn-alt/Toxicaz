@@ -442,7 +442,7 @@ export const botConfig = {
     economy: false,
     leveling: true,
     moderation: true,
-    logging: false,
+    logging: true,
     welcome: true,
 
     // Community engagement systems.
