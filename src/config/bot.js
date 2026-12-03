@@ -66,9 +66,9 @@ export const botConfig = {
 
     // Embed colors by application status.
     statusColors: {
-      pending: "#FFA500",
-      approved: "#00FF00",
-      denied: "#FF0000",
+      pending: "#FFFFFF",
+      approved: "#FFFFFF",
+      denied: "#FFFFFF",
     },
 
     // How long users must wait before submitting another application (hours).
@@ -91,55 +91,55 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#336699",
-      secondary: "#2F3136",
+      primary: "#FFFFFF",
+      secondary: "#FFFFFF",
 
       // Standard status colors for success/error/warning/info messages.
-      success: "#57F287",
-      error: "#ED4245",
-      warning: "#FEE75C",
-      info: "#3498DB",
+      success: "#FFFFFF",
+      error: "#FFFFFF",
+      warning: "#FFFFFF",
+      info: "#FFFFFF",
 
       // Neutral utility colors.
       light: "#FFFFFF",
-      dark: "#202225",
-      gray: "#99AAB5",
+      dark: "#FFFFFF",
+      gray: "#FFFFFF",
 
       // Discord-style palette shortcuts.
-      blurple: "#5865F2",
-      green: "#57F287",
-      yellow: "#FEE75C",
-      fuchsia: "#EB459E",
-      red: "#ED4245",
-      black: "#000000",
+      blurple: "#FFFFFF",
+      green: "#FFFFFF",
+      yellow: "#FFFFFF",
+      fuchsia: "#FFFFFF",
+      red: "#FFFFFF",
+      black: "#FFFFFF",
 
       // Feature-specific colors.
       giveaway: {
-        active: "#57F287",
-        ended: "#ED4245",
+        active: "#FFFFFF",
+        ended: "#FFFFFF",
       },
       ticket: {
-        open: "#57F287",
-        claimed: "#FAA61A",
-        closed: "#ED4245",
-        pending: "#99AAB5",
+        open: "#FFFFFF",
+        claimed: "#FFFFFF",
+        closed: "#FFFFFF",
+        pending: "#FFFFFF",
       },
-      economy: "#F1C40F",
-      birthday: "#E91E63",
-      moderation: "#9B59B6",
+      economy: "#FFFFFF",
+      birthday: "#FFFFFF",
+      moderation: "#FFFFFF",
 
       // Ticket priority color mapping.
       priority: {
-        none: "#95A5A6",
-        low: "#3498db",
-        medium: "#2ecc71",
-        high: "#f1c40f",
-        urgent: "#e74c3c",
+        none: "#FFFFFF",
+        low: "#FFFFFF",
+        medium: "#FFFFFF",
+        high: "#FFFFFF",
+        urgent: "#FFFFFF",
       },
     },
     footer: {
       // Default footer text used in bot embeds.
-      text: "Titan Bot",
+      text: "Resent",
       // Footer icon URL (null = no icon).
       icon: null,
     },
@@ -424,13 +424,13 @@ export const botConfig = {
   // GENERIC BOT MESSAGES
   // =========================
   messages: {
-    noPermission: "You do not have permission to use this command.",
-    cooldownActive: "Please wait {time} before using this command again.",
-    errorOccurred: "An error occurred while executing this command.",
+    noPermission: "you don't have these rights!",
+    cooldownActive: "try this command again in {time}.",
+    errorOccurred: "hmmm ... seems like an error occured 🤔",
     missingPermissions:
-      "I am missing required permissions to perform this action.",
-    commandDisabled: "This command has been disabled.",
-    maintenanceMode: "The bot is currently in maintenance mode.",
+      "That's above my paygrade pal.",
+    commandDisabled: "we've disabled this command, sorry >.<",
+    maintenanceMode: "im in maitnence mode currently, try talking to me later.",
   },
 
   // =========================
@@ -439,17 +439,17 @@ export const botConfig = {
   // Set any feature to `false` to disable it globally.
   features: {
     // Core systems.
-    economy: true,
+    economy: false,
     leveling: true,
     moderation: true,
-    logging: true,
+    logging: false,
     welcome: true,
 
     // Community engagement systems.
     tickets: true,
     giveaways: true,
-    birthday: true,
-    counter: true,
+    birthday: false,
+    counter: false,
 
     // Security and self-service systems.
     verification: true,
